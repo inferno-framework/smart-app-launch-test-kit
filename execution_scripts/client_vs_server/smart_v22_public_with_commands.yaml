@@ -14,12 +14,12 @@ comparison_config:
       patterns:
         - https://inferno.healthit.gov/reference-server # prod reference server
         - https://inferno-qa.healthit.gov/reference-server # qa reference server
-    - replacement: code_challenge=<CODE_CHALLENGE>
+    - replacement: code_challenge=<CODE_CHALLENGE> # url code challenge
       pattern: /code_challenge=[A-Za-z0-9_-]{43}/
+    - replacement: <CODE_CHALLENGE> # input code challenge
+      pattern: /\A[A-Za-z0-9_-]{43}\z/
     - replacement: launch=<LAUNCH_KEY>
       pattern: /launch=[a-f0-9]{64}/
-    - replacement: <CODE_CHALLENGE>
-      pattern: /\A[A-Za-z0-9_-]{43}\z/
     - replacement: <UUID>
       pattern: /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i
     - replacement: <JWT>

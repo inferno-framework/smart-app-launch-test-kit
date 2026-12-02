@@ -1,5 +1,33 @@
 [
   {
+    "test_group_id": "smart_stu2_2-smart_backend_services",
+    "result": "fail",
+    "inputs": [
+      {
+        "name": "backend_services_smart_auth_info",
+        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"requested_scopes\":\"system/*.rs\",\"client_id\":\"smart_client_test_demo\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
+      },
+      {
+        "name": "url",
+        "value": "<INFERNO_BASE_URL>/custom/smart_client_stu2_2/fhir"
+      }
+    ]
+  },
+  {
+    "test_group_id": "smart_stu2_2-smart_backend_services-smart_discovery_stu2_2",
+    "result": "pass",
+    "inputs": [
+      {
+        "name": "backend_services_smart_auth_info",
+        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"requested_scopes\":\"system/*.rs\",\"client_id\":\"smart_client_test_demo\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
+      },
+      {
+        "name": "url",
+        "value": "<INFERNO_BASE_URL>/custom/smart_client_stu2_2/fhir"
+      }
+    ]
+  },
+  {
     "test_id": "smart_stu2_2-smart_backend_services-smart_discovery_stu2_2-well_known_endpoint",
     "result": "pass",
     "inputs": [
@@ -115,12 +143,12 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_backend_services-smart_discovery_stu2_2",
-    "result": "pass",
+    "test_group_id": "smart_stu2_2-smart_backend_services-backend_services_authorization",
+    "result": "fail",
     "inputs": [
       {
         "name": "backend_services_smart_auth_info",
-        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"requested_scopes\":\"system/*.rs\",\"client_id\":\"smart_client_test_demo\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
+        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"token_url\":\"<INFERNO_BASE_URL>/custom/smart_client_stu2_2/auth/token\",\"auth_url\":\"<INFERNO_BASE_URL>/custom/smart_client_stu2_2/auth/authorization\",\"requested_scopes\":\"system/*.rs\",\"client_id\":\"smart_client_test_demo\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
       },
       {
         "name": "url",
@@ -279,34 +307,6 @@
       {
         "name": "bearer_token",
         "value": "<BASE64_JSON>"
-      }
-    ]
-  },
-  {
-    "test_group_id": "smart_stu2_2-smart_backend_services-backend_services_authorization",
-    "result": "fail",
-    "inputs": [
-      {
-        "name": "backend_services_smart_auth_info",
-        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"token_url\":\"<INFERNO_BASE_URL>/custom/smart_client_stu2_2/auth/token\",\"auth_url\":\"<INFERNO_BASE_URL>/custom/smart_client_stu2_2/auth/authorization\",\"requested_scopes\":\"system/*.rs\",\"client_id\":\"smart_client_test_demo\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
-      },
-      {
-        "name": "url",
-        "value": "<INFERNO_BASE_URL>/custom/smart_client_stu2_2/fhir"
-      }
-    ]
-  },
-  {
-    "test_group_id": "smart_stu2_2-smart_backend_services",
-    "result": "fail",
-    "inputs": [
-      {
-        "name": "backend_services_smart_auth_info",
-        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"requested_scopes\":\"system/*.rs\",\"client_id\":\"smart_client_test_demo\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
-      },
-      {
-        "name": "url",
-        "value": "<INFERNO_BASE_URL>/custom/smart_client_stu2_2/fhir"
       }
     ]
   }

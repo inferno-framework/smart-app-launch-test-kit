@@ -1,5 +1,37 @@
 [
   {
+    "test_suite_id": "smart_stu2_2",
+    "result": "pass"
+  },
+  {
+    "test_group_id": "smart_stu2_2-smart_full_standalone_launch",
+    "result": "pass",
+    "inputs": [
+      {
+        "name": "standalone_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"standalone_smart_auth_info\"}"
+      },
+      {
+        "name": "url",
+        "value": "<REFERENCE_SERVER_URL>/r4"
+      }
+    ]
+  },
+  {
+    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_discovery_stu2_2",
+    "result": "pass",
+    "inputs": [
+      {
+        "name": "standalone_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"standalone_smart_auth_info\"}"
+      },
+      {
+        "name": "url",
+        "value": "<REFERENCE_SERVER_URL>/r4"
+      }
+    ]
+  },
+  {
     "test_id": "smart_stu2_2-smart_full_standalone_launch-smart_discovery_stu2_2-well_known_endpoint",
     "result": "pass",
     "inputs": [
@@ -102,6 +134,20 @@
     ]
   },
   {
+    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_standalone_launch_stu2_2",
+    "result": "pass",
+    "inputs": [
+      {
+        "name": "standalone_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"standalone_smart_auth_info\"}"
+      },
+      {
+        "name": "url",
+        "value": "<REFERENCE_SERVER_URL>/r4"
+      }
+    ]
+  },
+  {
     "test_id": "smart_stu2_2-smart_full_standalone_launch-smart_standalone_launch_stu2_2-standalone_auth_tls",
     "result": "pass",
     "inputs": [
@@ -180,20 +226,6 @@
       {
         "type": "info",
         "message": "Inferno redirecting browser to <REFERENCE_SERVER_URL>/oauth/authorization?response_type=code&client_id=SAMPLE_PUBLIC_CLIENT_ID&redirect_uri=<INFERNO_BASE_URL>%2Fcustom%2Fsmart_stu2_2%2Fredirect&scope=launch%2Fpatient+openid+fhirUser+offline_access+patient%2F*.rs&state=<UUID>&aud=<REFERENCE_SERVER_URL>%2Fr4&code_challenge=<CODE_CHALLENGE>&code_challenge_method=S256."
-      }
-    ]
-  },
-  {
-    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_discovery_stu2_2",
-    "result": "pass",
-    "inputs": [
-      {
-        "name": "standalone_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"standalone_smart_auth_info\"}"
-      },
-      {
-        "name": "url",
-        "value": "<REFERENCE_SERVER_URL>/r4"
       }
     ]
   },
@@ -394,12 +426,16 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_standalone_launch_stu2_2",
+    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_openid_connect_stu2_2",
     "result": "pass",
     "inputs": [
       {
+        "name": "standalone_id_token",
+        "value": "<JWT>"
+      },
+      {
         "name": "standalone_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"standalone_smart_auth_info\"}"
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
       },
       {
         "name": "url",
@@ -600,20 +636,16 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_openid_connect_stu2_2",
+    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_standalone_refresh_without_scopes",
     "result": "pass",
     "inputs": [
       {
-        "name": "standalone_id_token",
-        "value": "<JWT>"
+        "name": "standalone_received_scopes",
+        "value": "launch/patient openid fhirUser offline_access patient/*.rs"
       },
       {
         "name": "standalone_smart_auth_info",
         "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
-      },
-      {
-        "name": "url",
-        "value": "<REFERENCE_SERVER_URL>/r4"
       }
     ]
   },
@@ -718,7 +750,7 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_standalone_refresh_without_scopes",
+    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_standalone_refresh_with_scopes",
     "result": "pass",
     "inputs": [
       {
@@ -832,26 +864,26 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_standalone_launch-smart_standalone_refresh_with_scopes",
+    "test_group_id": "smart_stu2_2-smart_full_ehr_launch",
     "result": "pass",
     "inputs": [
       {
-        "name": "standalone_received_scopes",
-        "value": "launch/patient openid fhirUser offline_access patient/*.rs"
+        "name": "ehr_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch openid fhirUser offline_access user/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"ehr_smart_auth_info\"}"
       },
       {
-        "name": "standalone_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
+        "name": "url",
+        "value": "<REFERENCE_SERVER_URL>/r4"
       }
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_standalone_launch",
+    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_discovery_stu2_2",
     "result": "pass",
     "inputs": [
       {
-        "name": "standalone_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"standalone_smart_auth_info\"}"
+        "name": "ehr_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch openid fhirUser offline_access user/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"ehr_smart_auth_info\"}"
       },
       {
         "name": "url",
@@ -958,6 +990,20 @@
         "verb": "get",
         "url": "<REFERENCE_SERVER_URL>/r4/metadata",
         "status": 200
+      }
+    ]
+  },
+  {
+    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_ehr_launch_stu2_2",
+    "result": "pass",
+    "inputs": [
+      {
+        "name": "ehr_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch openid fhirUser offline_access user/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"ehr_smart_auth_info\"}"
+      },
+      {
+        "name": "url",
+        "value": "<REFERENCE_SERVER_URL>/r4"
       }
     ]
   },
@@ -1081,20 +1127,6 @@
       {
         "type": "info",
         "message": "Inferno redirecting browser to <REFERENCE_SERVER_URL>/oauth/authorization?response_type=code&client_id=SAMPLE_PUBLIC_CLIENT_ID&redirect_uri=<INFERNO_BASE_URL>%2Fcustom%2Fsmart_stu2_2%2Fredirect&scope=launch+openid+fhirUser+offline_access+user%2F*.rs&state=<UUID>&aud=<REFERENCE_SERVER_URL>%2Fr4&launch=85+<UUID>&code_challenge=<CODE_CHALLENGE>&code_challenge_method=S256."
-      }
-    ]
-  },
-  {
-    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_discovery_stu2_2",
-    "result": "pass",
-    "inputs": [
-      {
-        "name": "ehr_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch openid fhirUser offline_access user/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"ehr_smart_auth_info\"}"
-      },
-      {
-        "name": "url",
-        "value": "<REFERENCE_SERVER_URL>/r4"
       }
     ]
   },
@@ -1295,12 +1327,16 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_ehr_launch_stu2_2",
+    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_openid_connect_stu2_2",
     "result": "pass",
     "inputs": [
       {
+        "name": "ehr_id_token",
+        "value": "<JWT>"
+      },
+      {
         "name": "ehr_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch openid fhirUser offline_access user/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"ehr_smart_auth_info\"}"
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch openid fhirUser offline_access user/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"ehr_smart_auth_info\"}"
       },
       {
         "name": "url",
@@ -1501,20 +1537,16 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_openid_connect_stu2_2",
+    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_ehr_refresh_without_scopes",
     "result": "pass",
     "inputs": [
       {
-        "name": "ehr_id_token",
-        "value": "<JWT>"
+        "name": "ehr_received_scopes",
+        "value": "launch openid fhirUser offline_access user/*.rs"
       },
       {
         "name": "ehr_smart_auth_info",
         "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch openid fhirUser offline_access user/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"ehr_smart_auth_info\"}"
-      },
-      {
-        "name": "url",
-        "value": "<REFERENCE_SERVER_URL>/r4"
       }
     ]
   },
@@ -1619,7 +1651,7 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_ehr_refresh_without_scopes",
+    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_ehr_refresh_with_scopes",
     "result": "pass",
     "inputs": [
       {
@@ -1733,26 +1765,26 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_ehr_launch-smart_ehr_refresh_with_scopes",
+    "test_group_id": "smart_stu2_2-smart_backend_services",
     "result": "pass",
     "inputs": [
       {
-        "name": "ehr_received_scopes",
-        "value": "launch openid fhirUser offline_access user/*.rs"
+        "name": "backend_services_smart_auth_info",
+        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"requested_scopes\":\"system/*.read\",\"client_id\":\"<JWT>\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
       },
       {
-        "name": "ehr_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch openid fhirUser offline_access user/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"ehr_smart_auth_info\"}"
+        "name": "url",
+        "value": "<REFERENCE_SERVER_URL>/r4"
       }
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_full_ehr_launch",
+    "test_group_id": "smart_stu2_2-smart_backend_services-smart_discovery_stu2_2",
     "result": "pass",
     "inputs": [
       {
-        "name": "ehr_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch openid fhirUser offline_access user/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"name\":\"ehr_smart_auth_info\"}"
+        "name": "backend_services_smart_auth_info",
+        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"requested_scopes\":\"system/*.read\",\"client_id\":\"<JWT>\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
       },
       {
         "name": "url",
@@ -1863,12 +1895,12 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_backend_services-smart_discovery_stu2_2",
+    "test_group_id": "smart_stu2_2-smart_backend_services-backend_services_authorization",
     "result": "pass",
     "inputs": [
       {
         "name": "backend_services_smart_auth_info",
-        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"requested_scopes\":\"system/*.read\",\"client_id\":\"<JWT>\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
+        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"system/*.read\",\"client_id\":\"<JWT>\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
       },
       {
         "name": "url",
@@ -2027,12 +2059,18 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_backend_services-backend_services_authorization",
+    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2",
     "result": "pass",
     "inputs": [
       {
-        "name": "backend_services_smart_auth_info",
-        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"system/*.read\",\"client_id\":\"<JWT>\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
+        "name": "custom_authorization_header"
+      },
+      {
+        "name": "optional_introspection_request_params"
+      },
+      {
+        "name": "standalone_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
       },
       {
         "name": "url",
@@ -2041,12 +2079,26 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_backend_services",
+    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_access_token_group_stu2_2",
     "result": "pass",
     "inputs": [
       {
-        "name": "backend_services_smart_auth_info",
-        "value": "{\"auth_type\":\"backend_services\",\"use_discovery\":\"true\",\"requested_scopes\":\"system/*.read\",\"client_id\":\"<JWT>\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"encryption_algorithm\":\"ES384\",\"name\":\"backend_services_smart_auth_info\"}"
+        "name": "standalone_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
+      },
+      {
+        "name": "url",
+        "value": "<REFERENCE_SERVER_URL>/r4"
+      }
+    ]
+  },
+  {
+    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_access_token_group_stu2_2-smart_discovery_stu2_2",
+    "result": "pass",
+    "inputs": [
+      {
+        "name": "standalone_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
       },
       {
         "name": "url",
@@ -2157,6 +2209,20 @@
     ]
   },
   {
+    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_access_token_group_stu2_2-smart_standalone_launch_stu2_2",
+    "result": "pass",
+    "inputs": [
+      {
+        "name": "standalone_smart_auth_info",
+        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
+      },
+      {
+        "name": "url",
+        "value": "<REFERENCE_SERVER_URL>/r4"
+      }
+    ]
+  },
+  {
     "test_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_access_token_group_stu2_2-smart_standalone_launch_stu2_2-standalone_auth_tls",
     "result": "pass",
     "inputs": [
@@ -2235,20 +2301,6 @@
       {
         "type": "info",
         "message": "Inferno redirecting browser to <REFERENCE_SERVER_URL>/oauth/authorization?response_type=code&client_id=SAMPLE_PUBLIC_CLIENT_ID&redirect_uri=<INFERNO_BASE_URL>%2Fcustom%2Fsmart_stu2_2%2Fredirect&scope=launch%2Fpatient+openid+fhirUser+offline_access+patient%2F*.rs&state=<UUID>&aud=<REFERENCE_SERVER_URL>%2Fr4&code_challenge=<CODE_CHALLENGE>&code_challenge_method=S256."
-      }
-    ]
-  },
-  {
-    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_access_token_group_stu2_2-smart_discovery_stu2_2",
-    "result": "pass",
-    "inputs": [
-      {
-        "name": "standalone_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
-      },
-      {
-        "name": "url",
-        "value": "<REFERENCE_SERVER_URL>/r4"
       }
     ]
   },
@@ -2449,30 +2501,22 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_access_token_group_stu2_2-smart_standalone_launch_stu2_2",
+    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_request_group",
     "result": "pass",
     "inputs": [
+      {
+        "name": "custom_authorization_header"
+      },
+      {
+        "name": "optional_introspection_request_params"
+      },
       {
         "name": "standalone_smart_auth_info",
         "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
       },
       {
-        "name": "url",
-        "value": "<REFERENCE_SERVER_URL>/r4"
-      }
-    ]
-  },
-  {
-    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_access_token_group_stu2_2",
-    "result": "pass",
-    "inputs": [
-      {
-        "name": "standalone_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
-      },
-      {
-        "name": "url",
-        "value": "<REFERENCE_SERVER_URL>/r4"
+        "name": "well_known_introspection_url",
+        "value": "<REFERENCE_SERVER_URL>/oauth/token/introspect"
       }
     ]
   },
@@ -2541,22 +2585,35 @@
     ]
   },
   {
-    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_request_group",
+    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_response_group",
     "result": "pass",
     "inputs": [
       {
-        "name": "custom_authorization_header"
+        "name": "active_token_introspection_response_body",
+        "value": "{\"sub\":\"<UUID>\",\"patient\":\"85\",\"scope\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"iss\":\"<REFERENCE_SERVER_URL>/r4\",\"active\":true,\"exp\":<EXP>,\"fhirUser\":\"<REFERENCE_SERVER_URL>/r4/Patient/85\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\"}"
       },
       {
-        "name": "optional_introspection_request_params"
+        "name": "invalid_token_introspection_response_body",
+        "value": "{\"active\":false}"
+      },
+      {
+        "name": "standalone_encounter_id"
+      },
+      {
+        "name": "standalone_id_token",
+        "value": "<JWT>"
+      },
+      {
+        "name": "standalone_patient_id",
+        "value": "85"
+      },
+      {
+        "name": "standalone_received_scopes",
+        "value": "launch/patient openid fhirUser offline_access patient/*.rs"
       },
       {
         "name": "standalone_smart_auth_info",
         "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
-      },
-      {
-        "name": "well_known_introspection_url",
-        "value": "<REFERENCE_SERVER_URL>/oauth/token/introspect"
       }
     ]
   },
@@ -2596,63 +2653,6 @@
       {
         "name": "invalid_token_introspection_response_body",
         "value": "{\"active\":false}"
-      }
-    ]
-  },
-  {
-    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2-smart_token_introspection_response_group",
-    "result": "pass",
-    "inputs": [
-      {
-        "name": "active_token_introspection_response_body",
-        "value": "{\"sub\":\"<UUID>\",\"patient\":\"85\",\"scope\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"iss\":\"<REFERENCE_SERVER_URL>/r4\",\"active\":true,\"exp\":<EXP>,\"fhirUser\":\"<REFERENCE_SERVER_URL>/r4/Patient/85\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\"}"
-      },
-      {
-        "name": "invalid_token_introspection_response_body",
-        "value": "{\"active\":false}"
-      },
-      {
-        "name": "standalone_encounter_id"
-      },
-      {
-        "name": "standalone_id_token",
-        "value": "<JWT>"
-      },
-      {
-        "name": "standalone_patient_id",
-        "value": "85"
-      },
-      {
-        "name": "standalone_received_scopes",
-        "value": "launch/patient openid fhirUser offline_access patient/*.rs"
-      },
-      {
-        "name": "standalone_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
-      }
-    ]
-  },
-  {
-    "test_suite_id": "smart_stu2_2",
-    "result": "pass"
-  },
-  {
-    "test_group_id": "smart_stu2_2-smart_token_introspection_stu2_2",
-    "result": "pass",
-    "inputs": [
-      {
-        "name": "custom_authorization_header"
-      },
-      {
-        "name": "optional_introspection_request_params"
-      },
-      {
-        "name": "standalone_smart_auth_info",
-        "value": "{\"auth_type\":\"public\",\"use_discovery\":\"true\",\"token_url\":\"<REFERENCE_SERVER_URL>/oauth/token\",\"auth_url\":\"<REFERENCE_SERVER_URL>/oauth/authorization\",\"requested_scopes\":\"launch/patient openid fhirUser offline_access patient/*.rs\",\"client_id\":\"SAMPLE_PUBLIC_CLIENT_ID\",\"pkce_support\":\"enabled\",\"pkce_code_challenge_method\":\"S256\",\"auth_request_method\":\"GET\",\"access_token\":\"<UUID>\",\"refresh_token\":\"<UUID>\",\"issue_time\":\"<TIMESTAMP>\",\"expires_in\":3600,\"name\":\"standalone_smart_auth_info\"}"
-      },
-      {
-        "name": "url",
-        "value": "<REFERENCE_SERVER_URL>/r4"
       }
     ]
   }

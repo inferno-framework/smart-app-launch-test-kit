@@ -1,5 +1,115 @@
 [
   {
+    "test_suite_id": "smart_client_stu2_2",
+    "result": "fail",
+    "inputs": [
+      {
+        "name": "client_id",
+        "value": "smart_client_test_demo"
+      },
+      {
+        "name": "echoed_fhir_response"
+      },
+      {
+        "name": "fhir_read_resources_bundle",
+        "value": "{\n  \"resourceType\": \"Bundle\",\n  \"entry\": [\n    {\n      \"resource\": {\n        \"resourceType\": \"Patient\",\n        \"id\": \"example\",\n        \"name\": [\n          {\n            \"family\": \"Chalmers\",\n            \"given\": [\n              \"Peter\",\n              \"James\"\n            ]\n          }\n        ],\n        \"gender\": \"male\",\n        \"birthDate\": \"1974-12-25\",\n        \"address\": [\n          {\n            \"line\": [\n              \"534 Erewhon St\"\n            ],\n            \"city\": \"Ann Arbor\",\n            \"state\": \"MI\",\n            \"postalCode\": \"48108\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+      },
+      {
+        "name": "fhir_user_relative_reference",
+        "value": "Patient/example"
+      },
+      {
+        "name": "launch_context",
+        "value": "{ \"patient\": \"example\" }"
+      },
+      {
+        "name": "smart_client_secret",
+        "value": "SAMPLE_SECRET"
+      },
+      {
+        "name": "smart_jwk_set",
+        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/.well-known/jwks.json"
+      },
+      {
+        "name": "smart_launch_urls",
+        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/launch"
+      },
+      {
+        "name": "smart_redirect_uris",
+        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/redirect"
+      }
+    ]
+  },
+  {
+    "test_group_id": "smart_client_stu2_2-smart_client_registration_bsca",
+    "result": "pass",
+    "inputs": [
+      {
+        "name": "client_id",
+        "value": "smart_client_test_demo"
+      },
+      {
+        "name": "smart_jwk_set",
+        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/.well-known/jwks.json"
+      }
+    ]
+  },
+  {
+    "test_id": "smart_client_stu2_2-smart_client_registration_bsca-smart_client_registration_bsca_verification",
+    "result": "pass",
+    "inputs": [
+      {
+        "name": "client_id",
+        "value": "smart_client_test_demo"
+      },
+      {
+        "name": "smart_jwk_set",
+        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/.well-known/jwks.json"
+      }
+    ]
+  },
+  {
+    "test_group_id": "smart_client_stu2_2-smart_client_access",
+    "result": "fail",
+    "inputs": [
+      {
+        "name": "client_id",
+        "value": "smart_client_test_demo"
+      },
+      {
+        "name": "echoed_fhir_response"
+      },
+      {
+        "name": "fhir_read_resources_bundle",
+        "value": "{\n  \"resourceType\": \"Bundle\",\n  \"entry\": [\n    {\n      \"resource\": {\n        \"resourceType\": \"Patient\",\n        \"id\": \"example\",\n        \"name\": [\n          {\n            \"family\": \"Chalmers\",\n            \"given\": [\n              \"Peter\",\n              \"James\"\n            ]\n          }\n        ],\n        \"gender\": \"male\",\n        \"birthDate\": \"1974-12-25\",\n        \"address\": [\n          {\n            \"line\": [\n              \"534 Erewhon St\"\n            ],\n            \"city\": \"Ann Arbor\",\n            \"state\": \"MI\",\n            \"postalCode\": \"48108\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+      },
+      {
+        "name": "fhir_user_relative_reference",
+        "value": "Patient/example"
+      },
+      {
+        "name": "launch_context",
+        "value": "{ \"patient\": \"example\" }"
+      },
+      {
+        "name": "smart_client_secret",
+        "value": "SAMPLE_SECRET"
+      },
+      {
+        "name": "smart_jwk_set",
+        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/.well-known/jwks.json"
+      },
+      {
+        "name": "smart_launch_urls",
+        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/launch"
+      },
+      {
+        "name": "smart_redirect_uris",
+        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/redirect"
+      }
+    ]
+  },
+  {
     "test_id": "smart_client_stu2_2-smart_client_access-smart_client_access_bsca_interaction",
     "result": "pass",
     "inputs": [
@@ -45,34 +155,6 @@
         "verb": "POST",
         "url": "<INFERNO_BASE_URL>/custom/smart_client_stu2_2/auth/token",
         "status": 200
-      }
-    ]
-  },
-  {
-    "test_id": "smart_client_stu2_2-smart_client_registration_bsca-smart_client_registration_bsca_verification",
-    "result": "pass",
-    "inputs": [
-      {
-        "name": "client_id",
-        "value": "smart_client_test_demo"
-      },
-      {
-        "name": "smart_jwk_set",
-        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/.well-known/jwks.json"
-      }
-    ]
-  },
-  {
-    "test_group_id": "smart_client_stu2_2-smart_client_registration_bsca",
-    "result": "pass",
-    "inputs": [
-      {
-        "name": "client_id",
-        "value": "smart_client_test_demo"
-      },
-      {
-        "name": "smart_jwk_set",
-        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/.well-known/jwks.json"
       }
     ]
   },
@@ -128,47 +210,6 @@
     ]
   },
   {
-    "test_group_id": "smart_client_stu2_2-smart_client_access",
-    "result": "fail",
-    "inputs": [
-      {
-        "name": "client_id",
-        "value": "smart_client_test_demo"
-      },
-      {
-        "name": "echoed_fhir_response"
-      },
-      {
-        "name": "fhir_read_resources_bundle",
-        "value": "{\n  \"resourceType\": \"Bundle\",\n  \"entry\": [\n    {\n      \"resource\": {\n        \"resourceType\": \"Patient\",\n        \"id\": \"example\",\n        \"name\": [\n          {\n            \"family\": \"Chalmers\",\n            \"given\": [\n              \"Peter\",\n              \"James\"\n            ]\n          }\n        ],\n        \"gender\": \"male\",\n        \"birthDate\": \"1974-12-25\",\n        \"address\": [\n          {\n            \"line\": [\n              \"534 Erewhon St\"\n            ],\n            \"city\": \"Ann Arbor\",\n            \"state\": \"MI\",\n            \"postalCode\": \"48108\"\n          }\n        ]\n      }\n    }\n  ]\n}"
-      },
-      {
-        "name": "fhir_user_relative_reference",
-        "value": "Patient/example"
-      },
-      {
-        "name": "launch_context",
-        "value": "{ \"patient\": \"example\" }"
-      },
-      {
-        "name": "smart_client_secret",
-        "value": "SAMPLE_SECRET"
-      },
-      {
-        "name": "smart_jwk_set",
-        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/.well-known/jwks.json"
-      },
-      {
-        "name": "smart_launch_urls",
-        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/launch"
-      },
-      {
-        "name": "smart_redirect_uris",
-        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/redirect"
-      }
-    ]
-  },
-  {
     "test_id": "smart_client_stu2_2-smart_client_access-smart_client_token_use_verification",
     "result": "pass",
     "inputs": [
@@ -183,47 +224,6 @@
         "verb": "GET",
         "url": "<INFERNO_BASE_URL>/custom/smart_client_stu2_2/fhir/Patient/example",
         "status": 200
-      }
-    ]
-  },
-  {
-    "test_suite_id": "smart_client_stu2_2",
-    "result": "fail",
-    "inputs": [
-      {
-        "name": "client_id",
-        "value": "smart_client_test_demo"
-      },
-      {
-        "name": "echoed_fhir_response"
-      },
-      {
-        "name": "fhir_read_resources_bundle",
-        "value": "{\n  \"resourceType\": \"Bundle\",\n  \"entry\": [\n    {\n      \"resource\": {\n        \"resourceType\": \"Patient\",\n        \"id\": \"example\",\n        \"name\": [\n          {\n            \"family\": \"Chalmers\",\n            \"given\": [\n              \"Peter\",\n              \"James\"\n            ]\n          }\n        ],\n        \"gender\": \"male\",\n        \"birthDate\": \"1974-12-25\",\n        \"address\": [\n          {\n            \"line\": [\n              \"534 Erewhon St\"\n            ],\n            \"city\": \"Ann Arbor\",\n            \"state\": \"MI\",\n            \"postalCode\": \"48108\"\n          }\n        ]\n      }\n    }\n  ]\n}"
-      },
-      {
-        "name": "fhir_user_relative_reference",
-        "value": "Patient/example"
-      },
-      {
-        "name": "launch_context",
-        "value": "{ \"patient\": \"example\" }"
-      },
-      {
-        "name": "smart_client_secret",
-        "value": "SAMPLE_SECRET"
-      },
-      {
-        "name": "smart_jwk_set",
-        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/.well-known/jwks.json"
-      },
-      {
-        "name": "smart_launch_urls",
-        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/launch"
-      },
-      {
-        "name": "smart_redirect_uris",
-        "value": "<INFERNO_BASE_URL>/custom/smart_stu2_2/redirect"
       }
     ]
   }

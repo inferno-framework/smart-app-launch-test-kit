@@ -10,12 +10,6 @@ sessions:
 
 comparison_config:
   normalized_strings:
-    - replacement: <REFERENCE_SERVER_URL>
-      patterns:
-        - https://inferno.healthit.gov/reference-server # prod reference server
-        - https://inferno-qa.healthit.gov/reference-server # qa reference server
-    - replacement: <UUID>
-      pattern: /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i
     - replacement: <BASE64_JSON>
       pattern: /eyJ[A-Za-z0-9+\/_-]+={0,2}/
   sessions:

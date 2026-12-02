@@ -9,7 +9,7 @@ end
 def ref_server_authorize(authorize_url, target_patient_id: nil, click_scopes: nil)
   options = Selenium::WebDriver::Options.chrome(args: ['--headless=new'])
   driver = Selenium::WebDriver.for(:chrome, options: options)
-  wait = Selenium::WebDriver::Wait.new(timeout: 10)
+  wait = Selenium::WebDriver::Wait.new(timeout: 30)
   driver.get authorize_url
   wait.until { driver.find_element(id: "button-#{target_patient_id}") }.click unless target_patient_id.nil?
   submit_button = wait.until { driver.find_element(id: 'submit') }

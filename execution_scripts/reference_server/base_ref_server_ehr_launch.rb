@@ -12,7 +12,7 @@ def ref_server_ehr_launch(launch_url, reference_server_fhir_base, target_patient
   
   options = Selenium::WebDriver::Options.chrome(args: ['--headless=new'])
   driver = Selenium::WebDriver.for(:chrome, options: options)
-  wait = Selenium::WebDriver::Wait.new(timeout: 10)
+  wait = Selenium::WebDriver::Wait.new(timeout: 30)
   driver.get launch_screen_url
   wait.until { driver.find_element(id: 'patientSelector').text.strip != 'Loading...' }
   driver.find_element(id: 'patientSelector').find_element(:xpath, "option[text()='#{target_patient_id}']").click
